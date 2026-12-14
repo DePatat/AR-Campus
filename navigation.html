@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR Campus Navigator - Navigation</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <div id="header-container"></div>
+
+    <!-- NAVIGATION CONTENT -->
+
+    <main class="navigation-section">
+
+        <h1>Where do you want to go?</h1>
+
+        <p>
+            Enter your destination and let AR Campus Navigator guide you.
+        </p>
+
+
+        <!-- DESTINATION -->
+
+        <div class="destination-box">
+
+            <label for="destination">
+                Where do you want to go?
+            </label>
+
+            <select id="destination">
+
+                <option value="Building 40 - Room 225">
+                    Campus 1 - Building 40 - Room 225
+                </option>
+
+                <option value="Library">
+                    Campus 1 - Library
+                </option>
+
+                <option value="Computer Lab">
+                    Campus 2 - Computer Lab-226
+                </option>
+
+                <option value="Cafeteria">
+                    Campus 1 - Cafeteria
+                </option>
+
+            </select>
+
+            <button onclick="startNavigation()">
+                Start Navigation
+            </button>
+
+        </div>
+
+
+        <!-- CAMPUS MAP / AR VIEW -->
+
+        <div class="ar-view">
+
+            <img src="images/MainMap.png" alt="University Campus Map">
+
+            <div class="ar-label">
+                AR VIEW
+            </div>
+
+            <div class="ar-arrow">
+                ↑
+            </div>
+
+            <div class="location-info">
+
+                <h3>Campus 1 - Building 40</h3>
+
+                <p>Room 225</p>
+
+                <p>📍 Next to Mensa</p>
+
+            </div>
+
+            <div class="ar-location">
+                You are here
+            </div>
+
+        </div>
+
+
+        <!-- ROUTE INFORMATION -->
+
+        <div class="route-info">
+
+            <div class="info-card">
+
+                <h3>Destination</h3>
+
+                <p id="destination-name">
+                    Campus 2 - Computer Lab-226
+                </p>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <h3>Distance</h3>
+
+                <p>120 m</p>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <h3>Location</h3>
+
+                <p>2nd Floor</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION RESULT -->
+
+        <div id="navigationResult" class="navigation-result">
+
+            <h2>Ready to navigate?</h2>
+
+            <p>
+                Select your destination and click
+                <strong>Start Navigation</strong>.
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <div id="footer-container"></div>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

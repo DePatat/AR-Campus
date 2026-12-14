@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR Campus Navigator - Equipment Guide</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div id="header-container"></div>
+
+
+    <!-- EQUIPMENT GUIDE -->
+
+    <main class="equipment-section">
+
+        <h1>Equipment Guide</h1>
+
+        <p class="equipment-intro">
+            Don't know how to use something on campus?
+            Scan it and learn how.
+        </p>
+
+        <div class="equipment-grid">
+
+            <!-- CAMPUS DOOR -->
+
+            <div class="equipment-card">
+
+                <img src="images/gate.jpg" alt="Campus Door">
+
+                <h2>Campus Door</h2>
+
+                <p>
+                    Learn how to open and use the campus door.
+                </p>
+
+                <button onclick="showEquipment('door')">
+                    Scan
+                </button>
+
+            </div>
+
+
+            <!-- CARD READER -->
+
+            <div class="equipment-card">
+
+                <img src="images/card reader.jpg" alt="Card Reader">
+
+                <h2>Card Reader</h2>
+
+                <p>
+                    Learn how to use your student card with the reader.
+                </p>
+
+                <button onclick="showEquipment('card')">
+                    Scan
+                </button>
+
+            </div>
+
+
+            <!-- DOCUMENT CAMERA -->
+
+            <div class="equipment-card">
+
+                <img src="images/document_camera.jpg" alt="Document Camera">
+
+                <h2>Document Camera</h2>
+
+                <p>
+                    Learn how to use the document camera for presentations.
+                </p>
+
+                <button onclick="showEquipment('camera')">
+                    Scan
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- SCAN RESULT -->
+
+        <div id="equipmentResult" class="equipment-result">
+
+            <p> <em> Select an equipment and click <strong> Scan </strong> how to use it.</em></p>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <div id="footer-container"></div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
