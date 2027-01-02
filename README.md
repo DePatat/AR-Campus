@@ -1,6 +1,8 @@
 Team members: 
-Manat Mit Kaur
-Evgenii Borovoi
+- Manat Mit Kaur
+- Evgenii Borovoi
+- Jose Julian Gamboa Moreno
+- Dania Noman Ali
 
 # AR Campus Navigator
 An interactive, web-based Augmented Reality (AR) navigation system designed to help students find classrooms, lecture halls, and facilities across campus.
